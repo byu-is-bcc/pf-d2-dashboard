@@ -1,6 +1,6 @@
 {
-  "run_started_at": "2026-12-08T02:41:37+00:00",
-  "run_finished_at": "2026-12-08T02:41:37+00:00",
+  "run_started_at": "2026-12-08T23:50:59+00:00",
+  "run_finished_at": "2026-12-08T23:51:00+00:00",
   "source": "committed seed extract (data/library_loans.csv)",
   "status": "ok",
   "suite": "core",
